@@ -1,0 +1,12 @@
+HISTORIAL DE PEDIDOS - RESTAURANTE MAR Y LUZ
+Archivo creado: 30/11/2026 20:16:40
+================================================
+
+REGISTRO DE CUENTA - RESTAURANTE MAR Y LUZ
+Fecha (día, mes, año): (1, 12, 2026)
+Mesa: 4 | Atendió: Omar | Modalidad: Pago junto
+Registro 1 | Caldo de guajolote | Cantidad: 2 | Precio: $150.00 | Importe: $300.00
+Registro 2 | Mole de guajolote | Cantidad: 2 | Precio: $150.00 | Importe: $300.00
+TOTAL A PAGAR: $600.00
+TOTAL FINAL: $600.00
+------------------------------------------------
