@@ -1,0 +1,12 @@
+HISTORIAL DE PEDIDOS - RESTAURANTE MAR Y LUZ
+================================================
+
+REGISTRO DE CUENTA - RESTAURANTE MAR Y LUZ
+Fecha (día, mes, año): (1, 1, 2027)
+Mesa: 1 | Atendió: Omar | Modalidad: Pago junto
+Registro 1 | Carne asada | Cantidad: 5 | Precio: $120.00 | Importe: $600.00
+Registro 2 | Chiles rellenos | Cantidad: 2 | Precio: $110.00 | Importe: $220.00
+Registro 3 | Pancita con patita de res | Cantidad: 4 | Precio: $110.00 | Importe: $440.00
+TOTAL A PAGAR: $1260.00
+TOTAL FINAL: $1260.00
+------------------------------------------------
